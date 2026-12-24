@@ -1,1 +1,1 @@
-# -gesture-christmas-tree-aurora
+# gesture-christmas-tree-aurora
